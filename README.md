@@ -17,7 +17,7 @@ Global Mobile Reviews Dataset: 50,000 reviews, 22 columns (7 brands, 22 models, 
 7. **Streamlit App:** Overview, Segments, Recommendations, Insights
 
 ## Key Insights
-- Budget: Realme, Xiaomi, Motorola, OnePlus (~$516) | Mid-range: Google, Samsung (~$859) | Premium: Apple (~$1,104)
+- Budget: Realme, Xiaomi, Motorola, OnePlus (about $516) | Mid-range: Google, Samsung (about $859) | Premium: Apple (about $1,104)
 - Ratings are about 3.1 in every segment, so price does not drive satisfaction
 - Overall rating is strongly linked to the spec ratings (~0.75)
 - Removing brand and noisy features improved clustering from 0.235 to 0.70
